@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "SafeGuard",
+    "slug": "safeguard-sos",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": { "backgroundColor": "#0a0a1a" },
+    "android": {
+      "package": "com.safeguard.sos",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "RECORD_AUDIO",
+        "CAMERA",
+        "VIBRATE",
+        "RECEIVE_BOOT_COMPLETED"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.safeguard.sos",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "SafeGuard needs your location for SOS alerts and safe route navigation.",
+        "NSLocationAlwaysUsageDescription": "SafeGuard tracks your location to share with trusted contacts in emergencies.",
+        "NSMicrophoneUsageDescription": "SafeGuard can detect distress in your voice to auto-trigger SOS alerts.",
+        "NSCameraUsageDescription": "SafeGuard can capture evidence photos during an SOS event if you enable this."
+      }
+    },
+    "plugins": ["expo-location", "expo-camera", "expo-notifications"]
+  }
+}
